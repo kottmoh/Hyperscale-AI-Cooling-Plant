@@ -1,0 +1,60 @@
+{
+  "comparison": "Regression against prior rounded hand calculations; not measured data",
+  "max_relative_difference_pct": 0.019986207351286485,
+  "comparisons": [
+    {
+      "metric": "Heat rejection (MW)",
+      "prior_rounded_calculation": 286.54,
+      "model": 286.5421934010347,
+      "relative_difference_pct": 0.0007654781303392283
+    },
+    {
+      "metric": "Cell airflow (m3/s)",
+      "prior_rounded_calculation": 127.22,
+      "model": 127.21864336941023,
+      "relative_difference_pct": 0.0010663658149412947
+    },
+    {
+      "metric": "Fan speed (rpm)",
+      "prior_rounded_calculation": 171.26,
+      "model": 171.2637922991163,
+      "relative_difference_pct": 0.002214351930572601
+    },
+    {
+      "metric": "Motor shaft power (kW)",
+      "prior_rounded_calculation": 32.22,
+      "model": 32.221995567021004,
+      "relative_difference_pct": 0.006193566173200587
+    },
+    {
+      "metric": "VFD frequency (Hz)",
+      "prior_rounded_calculation": 60.6795,
+      "model": 60.68084054913142,
+      "relative_difference_pct": 0.0022092290335619645
+    },
+    {
+      "metric": "Motor current (A)",
+      "prior_rounded_calculation": 48.45,
+      "model": 48.448865506826586,
+      "relative_difference_pct": 0.0023415751773316483
+    },
+    {
+      "metric": "Motor efficiency (%)",
+      "prior_rounded_calculation": 94.48,
+      "model": 94.47964676475517,
+      "relative_difference_pct": 0.0003738730364419242
+    },
+    {
+      "metric": "Transformer regulation (%)",
+      "prior_rounded_calculation": 2.19,
+      "model": 2.1902357214818604,
+      "relative_difference_pct": 0.010763537984496004
+    },
+    {
+      "metric": "Fan field input (MW)",
+      "prior_rounded_calculation": 6.1,
+      "model": 6.101219158648428,
+      "relative_difference_pct": 0.019986207351286485
+    }
+  ]
+}

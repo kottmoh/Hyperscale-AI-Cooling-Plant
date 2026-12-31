@@ -1,0 +1,23 @@
+test_air_heat_and_pressure (test_model.PlantTests.test_air_heat_and_pressure) ... ok
+test_ambient_affinity_and_equipment_fixed (test_model.PlantTests.test_ambient_affinity_and_equipment_fixed) ... ok
+test_cli_and_json (test_model.PlantTests.test_cli_and_json) ... ok
+test_config_changed_racks (test_model.PlantTests.test_config_changed_racks) ... ok
+test_coolant_energy (test_model.PlantTests.test_coolant_energy) ... ok
+test_design_ambient_identity (test_model.PlantTests.test_design_ambient_identity) ... ok
+test_electrical_budget (test_model.PlantTests.test_electrical_budget) ... ok
+test_fan_intersections (test_model.PlantTests.test_fan_intersections) ... ok
+test_invalid_configuration (test_model.PlantTests.test_invalid_configuration) ... ok
+test_it_split (test_model.PlantTests.test_it_split) ... ok
+test_motor_power_balance (test_model.PlantTests.test_motor_power_balance) ... ok
+test_no_silent_feasible_fallback (test_model.PlantTests.test_no_silent_feasible_fallback) ... ok
+test_overload_and_hot_ambient (test_model.PlantTests.test_overload_and_hot_ambient) ... ok
+test_pitch_limits (test_model.PlantTests.test_pitch_limits) ... ok
+test_prior_rounded_benchmarks (test_model.PlantTests.test_prior_rounded_benchmarks) ... ok
+test_reference_case (test_model.PlantTests.test_reference_case) ... ok
+test_thermal_balance (test_model.PlantTests.test_thermal_balance) ... ok
+test_transformer_peak_efficiency (test_model.PlantTests.test_transformer_peak_efficiency) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.184s
+
+OK

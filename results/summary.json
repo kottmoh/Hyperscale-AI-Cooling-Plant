@@ -1,0 +1,8 @@
+{
+  "design_feasible": true,
+  "sweep_points": 117,
+  "feasible_sweep_points": 105,
+  "minimum_feasible_sample_c": -20.0,
+  "maximum_feasible_sample_c": 32.0,
+  "largest_benchmark_difference_pct": 0.019986207351286485
+}

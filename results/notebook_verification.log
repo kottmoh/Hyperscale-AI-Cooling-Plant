@@ -1,0 +1,7 @@
+Notebook code cell 1: PASS
+Notebook code cell 3: PASS
+Heat rejection: 286.542 MW
+Fan field: 6.101 MW
+Thermal and motor balances verified.
+Widget construction, value-change callbacks, and off-design warning presentation: PASS
+Notebook verified in-process; separate browser/Jupyter rendering not exercised.

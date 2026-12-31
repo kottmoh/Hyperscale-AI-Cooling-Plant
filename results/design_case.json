@@ -1,0 +1,359 @@
+{
+  "config": {
+    "racks": 2006,
+    "rack_kw": 140.0,
+    "liquid_fraction": 0.85,
+    "cdu_kw": 1360.0,
+    "rack_density": 1020.0,
+    "rack_cp": 3900.0,
+    "rack_delta_k": 13.0,
+    "rack_head_m": 30.0,
+    "rack_pump_eff": 0.78,
+    "facility_density": 1030.0,
+    "facility_cp": 3850.0,
+    "facility_delta_k": 12.0,
+    "facility_head_m": 35.0,
+    "facility_pump_eff": 0.8,
+    "pump_motor_eff": 0.95,
+    "air_handler_fraction": 0.03,
+    "fan_count": 172,
+    "transformer_blocks": 4,
+    "elevation_m": 211.0,
+    "design_ambient_c": 32.2,
+    "discharge_rise_k": 12.0,
+    "air_cp": 1006.0,
+    "air_r": 287.05,
+    "fan_diameter_ft": 20.0,
+    "hub_ratio": 0.2,
+    "static_pressure_pa": 174.362237,
+    "reference_rpm": 170.0,
+    "gearbox_ratio": 7.0,
+    "gearbox_eff": 0.97,
+    "vfd_eff": 0.97,
+    "grid_pf": 0.95,
+    "min_speed_fraction": 0.2,
+    "max_tip_fpm": 11000.0,
+    "min_vfd_hz": 12.0,
+    "max_vfd_hz": 66.0
+  },
+  "thermal": {
+    "it_W": 280840000.0,
+    "liquid_W": 238714000.0,
+    "air_W": 42126000.0,
+    "cdu_count": 176,
+    "rack_flow_m3_s": 4.6160420775805395,
+    "rack_flow_L_min_per_rack": 138.06706114398423,
+    "rack_hyd_W": 1385671.2071005919,
+    "rack_shaft_W": 1776501.5475648614,
+    "rack_electric_W": 1870001.6290156436,
+    "air_handler_W": 1263780.0,
+    "facility_flow_m3_s": 6.021565027550849,
+    "facility_hyd_W": 2129529.482775872,
+    "facility_shaft_W": 2661911.85346984,
+    "facility_electric_W": 2802012.4773366735,
+    "heat_rejection_W": 286542193.4010347,
+    "heat_cell_W": 1665942.9848897366,
+    "heat_residual_W": 1.1641532182693481e-08,
+    "atmospheric_pressure_Pa": 98815.75679499727,
+    "air_density_kg_m3": 1.084751220006421,
+    "discharge_c": 44.2,
+    "cell_massflow_kg_s": 138.00057860252954,
+    "cell_flow_m3_s": 127.21864336941023,
+    "fan_annular_area_m2": 28.01889676417524,
+    "velocity_pressure_Pa": 11.181488192963364,
+    "total_pressure_Pa": 185.54372519296336,
+    "system_k": 0.011464226335778862
+  },
+  "candidates": [
+    {
+      "fan": {
+        "pitch": "A",
+        "flow_m3_s": 127.21864336941023,
+        "pressure_Pa": 185.54372519296336,
+        "rpm": 193.44673741397872,
+        "tip_fpm": 12154.616982413387,
+        "efficiency": 0.7955010489460586,
+        "air_power_W": 23604.621004755463,
+        "fan_shaft_W": 29672.645983344326,
+        "motor_shaft_W": 30590.35668386013,
+        "motor_rpm": 1354.127161897851
+      },
+      "equipment": {
+        "motor_hp": 50,
+        "motor_parameters": {
+          "R1_ohm": 0.096,
+          "R2_ohm": 0.07479889807162535,
+          "X1_ohm": 0.43307064642282656,
+          "X2_ohm": 0.43307064642282656,
+          "Xm_ohm": 12.788881084964371,
+          "rotational_W": 799.8373088
+        },
+        "motor": {
+          "frequency_Hz": 68.49954292927242,
+          "slip": 0.011579417912304248,
+          "synchronous_rpm": 1369.9908585854484,
+          "rpm": 1354.127161897851,
+          "line_current_A": 45.52395574176613,
+          "power_factor": 0.8548634712738614,
+          "input_W": 32354.792360885065,
+          "air_gap_W": 31757.93236352812,
+          "shaft_W": 30590.356683860136,
+          "stator_copper_W": 596.8599973569451,
+          "rotor_copper_W": 367.7383708679843,
+          "rotational_W": 799.8373088,
+          "efficiency": 0.9454660176043033,
+          "induced_torque_Nm": 221.36345887383862,
+          "power_residual_W": 0.0
+        },
+        "transformer": {
+          "rating_kVA": 2000,
+          "load_fraction": 0.7548866367433846,
+          "line_current_A": 1815.9750122143516,
+          "voltage_regulation": 0.02073564250809536,
+          "efficiency": 0.9914269039755268,
+          "loss_W": 12402.58826650669,
+          "output_W": 1434284.6098124308,
+          "peak_efficiency_load": 0.4264014327112209
+        },
+        "block_kVA": 1509.7732734867693,
+        "field_W": 5786748.79231575,
+        "violations": [
+          "Fan tip speed exceeds limit",
+          "VFD frequency outside allowed band"
+        ]
+      },
+      "feasible": false
+    },
+    {
+      "fan": {
+        "pitch": "B",
+        "flow_m3_s": 127.21864336941023,
+        "pressure_Pa": 185.54372519296336,
+        "rpm": 181.49793635808282,
+        "tip_fpm": 11403.851670085216,
+        "efficiency": 0.7752099846684825,
+        "air_power_W": 23604.621004755463,
+        "fan_shaft_W": 30449.325307451953,
+        "motor_shaft_W": 31391.057017991705,
+        "motor_rpm": 1270.4855545065798
+      },
+      "equipment": {
+        "motor_hp": 50,
+        "motor_parameters": {
+          "R1_ohm": 0.096,
+          "R2_ohm": 0.07479889807162535,
+          "X1_ohm": 0.43307064642282656,
+          "X2_ohm": 0.43307064642282656,
+          "Xm_ohm": 12.788881084964371,
+          "rotational_W": 799.8373088
+        },
+        "motor": {
+          "frequency_Hz": 64.28717612668925,
+          "slip": 0.011867038612130485,
+          "synchronous_rpm": 1285.743522533785,
+          "rpm": 1270.4855545065798,
+          "line_current_A": 46.96833924478533,
+          "power_factor": 0.8505479175512334,
+          "input_W": 33212.827859162506,
+          "air_gap_W": 32577.4926904355,
+          "shaft_W": 31391.057017991705,
+          "stator_copper_W": 635.3351687270136,
+          "rotor_copper_W": 386.59836364379674,
+          "rotational_W": 799.8373088,
+          "efficiency": 0.9451485778658795,
+          "induced_torque_Nm": 241.95505111339142,
+          "power_residual_W": -1.0913936421275139e-11
+        },
+        "transformer": {
+          "rating_kVA": 2000,
+          "load_fraction": 0.7749059131546325,
+          "line_current_A": 1864.1339064852496,
+          "voltage_regulation": 0.021307153837862514,
+          "efficiency": 0.991309148187668,
+          "loss_W": 12907.906374993247,
+          "output_W": 1472321.2349938017,
+          "peak_efficiency_load": 0.4264014327112209
+        },
+        "block_kVA": 1549.8118263092651,
+        "field_W": 5940916.565475181,
+        "violations": [
+          "Fan tip speed exceeds limit"
+        ]
+      },
+      "feasible": false
+    },
+    {
+      "fan": {
+        "pitch": "C",
+        "flow_m3_s": 127.21864336941023,
+        "pressure_Pa": 185.54372519296336,
+        "rpm": 171.2637922991163,
+        "tip_fpm": 10760.821434256639,
+        "efficiency": 0.7552189242602706,
+        "air_power_W": 23604.621004755463,
+        "fan_shaft_W": 31255.33570001037,
+        "motor_shaft_W": 32221.995567021004,
+        "motor_rpm": 1198.8465460938141
+      },
+      "equipment": {
+        "motor_hp": 50,
+        "motor_parameters": {
+          "R1_ohm": 0.096,
+          "R2_ohm": 0.07479889807162535,
+          "X1_ohm": 0.43307064642282656,
+          "X2_ohm": 0.43307064642282656,
+          "Xm_ohm": 12.788881084964371,
+          "rotational_W": 799.8373088
+        },
+        "motor": {
+          "frequency_Hz": 60.68084054913142,
+          "slip": 0.012170451789354515,
+          "synchronous_rpm": 1213.6168109826283,
+          "rpm": 1198.8465460938141,
+          "line_current_A": 48.448865506826586,
+          "power_factor": 0.846698315998492,
+          "input_W": 34104.69521255782,
+          "air_gap_W": 33428.67495271502,
+          "shaft_W": 32221.995567020997,
+          "stator_copper_W": 676.0202598427885,
+          "rotor_copper_W": 406.8420768940209,
+          "rotational_W": 799.8373088,
+          "efficiency": 0.9447964676475518,
+          "induced_torque_Nm": 263.0322262310676,
+          "power_residual_W": 1.4551915228366852e-11
+        },
+        "transformer": {
+          "rating_kVA": 2000,
+          "load_fraction": 0.7957145383288042,
+          "line_current_A": 1914.1916787593082,
+          "voltage_regulation": 0.021902357214818605,
+          "efficiency": 0.991183947674905,
+          "loss_W": 13447.166837379064,
+          "output_W": 1511857.6228247278,
+          "peak_efficiency_load": 0.4264014327112209
+        },
+        "block_kVA": 1591.4290766576084,
+        "field_W": 6101219.1586484285,
+        "violations": []
+      },
+      "feasible": true
+    }
+  ],
+  "design": {
+    "fan": {
+      "pitch": "C",
+      "flow_m3_s": 127.21864336941023,
+      "pressure_Pa": 185.54372519296336,
+      "rpm": 171.2637922991163,
+      "tip_fpm": 10760.821434256639,
+      "efficiency": 0.7552189242602706,
+      "air_power_W": 23604.621004755463,
+      "fan_shaft_W": 31255.33570001037,
+      "motor_shaft_W": 32221.995567021004,
+      "motor_rpm": 1198.8465460938141
+    },
+    "equipment": {
+      "motor_hp": 50,
+      "motor_parameters": {
+        "R1_ohm": 0.096,
+        "R2_ohm": 0.07479889807162535,
+        "X1_ohm": 0.43307064642282656,
+        "X2_ohm": 0.43307064642282656,
+        "Xm_ohm": 12.788881084964371,
+        "rotational_W": 799.8373088
+      },
+      "motor": {
+        "frequency_Hz": 60.68084054913142,
+        "slip": 0.012170451789354515,
+        "synchronous_rpm": 1213.6168109826283,
+        "rpm": 1198.8465460938141,
+        "line_current_A": 48.448865506826586,
+        "power_factor": 0.846698315998492,
+        "input_W": 34104.69521255782,
+        "air_gap_W": 33428.67495271502,
+        "shaft_W": 32221.995567020997,
+        "stator_copper_W": 676.0202598427885,
+        "rotor_copper_W": 406.8420768940209,
+        "rotational_W": 799.8373088,
+        "efficiency": 0.9447964676475518,
+        "induced_torque_Nm": 263.0322262310676,
+        "power_residual_W": 1.4551915228366852e-11
+      },
+      "transformer": {
+        "rating_kVA": 2000,
+        "load_fraction": 0.7957145383288042,
+        "line_current_A": 1914.1916787593082,
+        "voltage_regulation": 0.021902357214818605,
+        "efficiency": 0.991183947674905,
+        "loss_W": 13447.166837379064,
+        "output_W": 1511857.6228247278,
+        "peak_efficiency_load": 0.4264014327112209
+      },
+      "block_kVA": 1591.4290766576084,
+      "field_W": 6101219.1586484285,
+      "violations": []
+    },
+    "feasible": true
+  },
+  "operating": {
+    "ambient_c": 32.2,
+    "speed_fraction": 1.0,
+    "fan": {
+      "pitch": "C",
+      "flow_m3_s": 127.21864336941023,
+      "pressure_Pa": 185.54372519296336,
+      "rpm": 171.2637922991163,
+      "tip_fpm": 10760.821434256639,
+      "efficiency": 0.7552189242602706,
+      "air_power_W": 23604.621004755463,
+      "fan_shaft_W": 31255.33570001037,
+      "motor_shaft_W": 32221.995567021004,
+      "motor_rpm": 1198.8465460938141
+    },
+    "equipment": {
+      "motor_hp": 50,
+      "motor_parameters": {
+        "R1_ohm": 0.096,
+        "R2_ohm": 0.07479889807162535,
+        "X1_ohm": 0.43307064642282656,
+        "X2_ohm": 0.43307064642282656,
+        "Xm_ohm": 12.788881084964371,
+        "rotational_W": 799.8373088
+      },
+      "motor": {
+        "frequency_Hz": 60.68084054913142,
+        "slip": 0.012170451789354515,
+        "synchronous_rpm": 1213.6168109826283,
+        "rpm": 1198.8465460938141,
+        "line_current_A": 48.448865506826586,
+        "power_factor": 0.846698315998492,
+        "input_W": 34104.69521255782,
+        "air_gap_W": 33428.67495271502,
+        "shaft_W": 32221.995567020997,
+        "stator_copper_W": 676.0202598427885,
+        "rotor_copper_W": 406.8420768940209,
+        "rotational_W": 799.8373088,
+        "efficiency": 0.9447964676475518,
+        "induced_torque_Nm": 263.0322262310676,
+        "power_residual_W": 1.4551915228366852e-11
+      },
+      "transformer": {
+        "rating_kVA": 2000,
+        "load_fraction": 0.7957145383288042,
+        "line_current_A": 1914.1916787593082,
+        "voltage_regulation": 0.021902357214818605,
+        "efficiency": 0.991183947674905,
+        "loss_W": 13447.166837379064,
+        "output_W": 1511857.6228247278,
+        "peak_efficiency_load": 0.4264014327112209
+      },
+      "block_kVA": 1591.4290766576084,
+      "field_W": 6101219.1586484285,
+      "violations": []
+    },
+    "feasible": true,
+    "violations": []
+  },
+  "fixed_cooling_auxiliary_W": 5935794.106352317,
+  "design_total_cooling_W": 12037013.265000746
+}

@@ -142,6 +142,25 @@ python verify_notebook.py
 
 ![Notebook scenario plot preview](docs/dashboard_preview.png)
 
+## Original engineering notebooks
+
+The original application and plots from the coursework are retained alongside the refactored, tested portfolio model:
+
+| Notebook | Purpose |
+|---|---|
+| [Project_app.ipynb](notebooks/Project_app.ipynb) | Original interactive sizing application, parameter inputs, numerical calculation engine and sample CLI scenarios |
+| [Project_graphs_report.ipynb](notebooks/Project_graphs_report.ipynb) | Original report figures: fan operating curves, motor torque/speed and efficiency, variable-frequency behavior, and transformer loading |
+
+To run the original notebooks locally, install the repository dependencies, open Jupyter from the `notebooks/` directory, and run the desired notebook with a Python kernel:
+
+```bash
+python -m pip install -r requirements.txt
+cd notebooks
+jupyter lab
+```
+
+Run the application notebook from its own directory because its first cell writes its original `run_model.py` into the current working directory. It also generates its own requirements file. GitHub displays saved notebook outputs, but interactive widgets require a running Jupyter kernel. The original notebooks are retained without changes; the automated verification below applies to the refactored portfolio implementation, not these archived notebooks.
+
 ## Verification
 
 | Verification | Result |
@@ -184,4 +203,4 @@ The references support engineering principles, not the illustrative equipment fi
 
 ---
 
-This standalone implementation is based on prior engineering coursework. Original university instructions, report, student identifiers, restricted handouts and course-specific controls are not published.
+This standalone implementation is based on prior engineering coursework. The original user-authored application and report-figure notebooks are included; university instructions, the written report, student identifiers and restricted handouts are not published.
